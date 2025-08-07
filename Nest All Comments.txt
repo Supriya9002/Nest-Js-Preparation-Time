@@ -1,0 +1,19 @@
+Nest Run Comments
+
+npm run start:dev  Start the Development Server
+npm run start	Starts the app without watch mode
+npm run build	Compiles the TypeScript code into JavaScript
+npm run start:prod	Runs the app in production mode (after build)
+npm run test	Runs unit tests
+
+
+ "prettier/prettier": 0,
+
+Supriya123@
+
+
+**For Radis**
+wsl
+npm run start
+npm run start:dev
+sudo service redis-server start
